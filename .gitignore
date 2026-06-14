@@ -1,0 +1,106 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+*.so
+
+# ── Virtual Environment ────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Environment & Secrets ──────────────────────────────
+.env
+.env.*
+!.env.development
+!.env.production
+*.key
+*.pem
+*.crt
+
+# ── Database ───────────────────────────────────────────
+*.sqlite3
+*.sqlite
+*.db
+
+# ── Media / Uploads ────────────────────────────────────
+media/
+staticfiles/
+static/
+
+# ── ML / Weights ───────────────────────────────────────
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# ── Node / Frontend Build ──────────────────────────────
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+yolo-detection-frontend/node_modules/
+yolo-detection-frontend/dist/
+yolo-detection-frontend/package-lock.json
+
+# ── Root package.json (Playwright dev dependency) ──────
+/package.json
+
+# ── Testing ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+e2e/report/
+e2e/.auth/
+e2e/screenshots/
+e2e/test-results/
+e2e/demo-output/
+playwright-report/
+test-results/
+
+# ── Test fixtures (generated at runtime) ───────────────
+e2e/fixtures/*.jpg
+e2e/fixtures/*.jpeg
+e2e/fixtures/*.png
+e2e/fixtures/*.mp4
+e2e/fixtures/*.avi
+e2e/fixtures/*.mov
+
+# ── Debug files ────────────────────────────────────────
+e2e/debug*.ts
+/tmp/
+
+# ── IDE ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.orig
+*.history
+
+# ── OS ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.dll
+*.exe
+*.msi
+
+# ── Logs / Temp ────────────────────────────────────────
+*.log
+.cache/
+temp/
+logs/
+
+# ── Claude ─────────────────────────────────────────────
+.claude/
